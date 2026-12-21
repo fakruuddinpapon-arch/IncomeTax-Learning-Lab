@@ -50,7 +50,8 @@ elif "Unit II" in unit:
         "1. Basic Concepts of Salary & Computations",
         "2. Allowances and Perquisites under Salary",
         "3. Income from House Property & Computations",
-        "4. PGBP & Presumptive Taxation"
+        "4. PGBP & Presumptive Taxation",
+        "5. Depreciation Allowance [Section 32]"
     ])
     
     if "Basic Concepts of Salary" in topic:
@@ -61,6 +62,8 @@ elif "Unit II" in unit:
         unit2_topic3.render()
     elif "PGBP & Presumptive" in topic:
         unit2_topic4.render()
+    elif "Depreciation Allowance" in topic:
+        unit2_topic5.render()
     else:
         st.title(topic)
         st.info("🚧 This lesson is next on our roadmap!")
