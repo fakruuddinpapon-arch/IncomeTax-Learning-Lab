@@ -48,13 +48,16 @@ if "Unit I" in unit:
 elif "Unit II" in unit:
     topic = st.sidebar.selectbox("Select Topic", [
         "1. Basic Concepts of Salary & Computations",
-        "2. Allowances and Perquisites under Salary"
+        "2. Allowances and Perquisites under Salary",
+        "3. Income from House Property & Computations"
     ])
     
     if "Basic Concepts of Salary" in topic:
         unit2_topic1.render()
     elif "Allowances and Perquisites" in topic:
         unit2_topic2.render()
+    elif "Income from House Property" in topic:
+        unit2_topic3.render()
     else:
         st.title(topic)
         st.info("🚧 This lesson is next on our roadmap!")
