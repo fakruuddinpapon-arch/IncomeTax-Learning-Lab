@@ -23,7 +23,8 @@ if "Unit I" in unit:
         "1. Previous Year and Assessment Year",
         "2. Income, Assessee and Persons",
         "3. Incomes and Agricultural Income",
-        "4 & 5. Computation & Exempted Incomes"
+        "4 & 5. Computation & Exempted Incomes",
+        "6 & 7. Tax Planning, Evasion & Management"
     ])
     
     if "Previous Year" in topic:
@@ -34,6 +35,8 @@ if "Unit I" in unit:
         unit1_topic3.render()
     elif "Computation & Exempted" in topic:
         unit1_topics4_5.render()
+    elif "Tax Planning, Evasion" in topic:
+        unit1_topics6_7.render()
     else:
         st.title(topic)
         st.info("🚧 This lesson is next on our roadmap!")
