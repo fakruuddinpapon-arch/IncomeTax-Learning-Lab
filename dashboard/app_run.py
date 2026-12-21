@@ -1,6 +1,7 @@
 import streamlit as st
 from views import unit1_topic1, unit1_topic2, unit1_topic3, unit1_topics4_5, unit1_topics6_7, unit1_topics8_9_10
-from views import unit2_topic1
+from views import unit2_topic1, unit2_topic2, unit2_topic3, unit2_topic4, unit2_topic5
+from views import unit3_topic1
 
 st.set_page_config(
     page_title="IncomeTax-Learning-Lab",
@@ -67,6 +68,18 @@ elif "Unit II" in unit:
     else:
         st.title(topic)
         st.info("🚧 This lesson is next on our roadmap!")
+
+elif "Unit III" in unit:
+    topic = st.sidebar.selectbox("Select Topic", [
+        "1. Capital Gains – Basic Concepts & Computation"
+    ])
+    
+    if "Capital Gains – Basic Concepts" in topic:
+        unit3_topic1.render()
+    else:
+        st.title(topic)
+        st.info("🚧 This lesson is next on our roadmap!")
+
 else:
     st.title(unit)
     st.info("🚧 Modules for this unit will be unlocked as we progress.")
