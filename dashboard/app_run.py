@@ -22,13 +22,15 @@ if "Unit I" in unit:
     topic = st.sidebar.selectbox("Select Topic", [
         "1. Previous Year and Assessment Year",
         "2. Income, Assessee and Persons",
-        "3. Agricultural Income (Coming Soon)"
+        "3. Incomes and Agricultural Income"
     ])
     
     if "Previous Year" in topic:
         unit1_topic1.render()
     elif "Income, Assessee" in topic:
         unit1_topic2.render()
+    elif "Agricultural Income" in topic:
+        unit1_topic3.render()
     else:
         st.title(topic)
         st.info("🚧 This lesson is next on our roadmap!")
