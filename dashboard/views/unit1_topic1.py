@@ -5,53 +5,71 @@ def render():
     st.subheader("Topic 1: Previous Year and Assessment Year")
     
     tab1, tab2, tab3, tab4, tab5, tab6 = st.tabs([
-        "📖 Simple Explanation", 
-        "📝 Exam-Ready Answer", 
+        "📖 Level 1: Complete Understanding", 
+        "📝 Level 2: Exam Revision & Notes", 
         "🧮 Numerical & Python", 
         "❓ Ask Teacher", 
         "✍️ Practice Exercise", 
-        "🔍 Revision Notes"
+        "🔍 Revision Checklist"
     ])
     
     with tab1:
-        st.markdown("### 1. Simple English Explanation")
-        st.write("""
-        Under the Indian Income Tax Act, 1961, tax is calculated on the income earned during a specific financial year, but it is paid and assessed in the subsequent financial year.
-        
-        - **Previous Year (Section 3):** The financial year (1st April to 31st March) in which you **earn** the income.
-        - **Assessment Year (Section 2(9)):** The financial year immediately following the previous year in which that income is **examined, calculated, and taxed**.
-        """)
-        
-        st.markdown("### 2. Bengali Explanation (বাংলায় সহজ ব্যাখ্যা)")
+        st.markdown("### Level 1: Complete Academic Understanding")
         st.markdown("""
-        > যে আর্থিক বছরে (১লা এপ্রিল থেকে ৩১শে মার্চ) আপনি আয় উপার্জন করেন তাকে **Previous Year (পূর্ববর্তী বছর)** বলে, আর যে বছরে সেই আয়ের ওপর হিসাব করে ট্যাক্স দিতে হয় বা মূল্যায়ন করা হয় তাকে **Assessment Year (মূল্যায়ন বছর)** বলে। যেমন: ২০২৫-২৬ সালের আয় ২০২৫-২৬ আর্থিক বছরে অর্জিত হয়ে ২০২৬-২৭ আর্থিক বছরে করের আওতায় আসবে।
+        #### 1. Introduction and Legal Framework
+        In the Indian tax system, income earned during a specific period is not taxed in the same period; rather, it is computed, assessed, and taxed in the subsequent period under the Income Tax Act, 1961.
+        
+        #### 2. Statutory Definitions
+        * **Previous Year (Section 3):** 
+          - *Definition:* The financial year immediately preceding the assessment year.
+          - *Meaning:* The financial period (1st April to 31st March) during which income is actually earned.
+        * **Assessment Year [Section 2(9)]:** 
+          - *Definition:* The period of 12 months commencing on 1st April every year and ending on 31st March of the next year.
+          - *Meaning:* The year in which income earned in the previous year is evaluated, computed, and taxed.
+        
+        #### 3. General Rule and Universal Principle
+        - **The Rule:** Income earned in the Previous Year (e.g., 2025–26) is charged to tax in the immediately following Assessment Year (e.g., 2026–27).
+        - **Rationale:** Total taxable income can only be determined after the earning financial year concludes on 31st March.
+        
+        #### 4. Exceptions to the General Rule (Assessment in Same Previous Year)
+        1. **Income of non-residents leaving India (Section 174)**
+        2. **AOP / BOI formed for a short event (Section 174A)**
+        3. **Persons transferring assets to avoid tax (Section 175)**
+        4. **Discontinued Business (Section 176)**
+        
+        #### 5. Case Study & Calculation
+        - **Taxpayer:** Mr. Amit Sharma (Varanasi)
+        - **Earnings:** ₹12,00,000 between 1st April 2025 and 31st March 2026.
+        - **Previous Year:** 2025–26
+        - **Assessment Year:** 2026–27
         """)
         
     with tab2:
-        st.markdown("### Exam-Ready Answer (BHU B.Com Examination)")
+        st.markdown("### Level 2: Exam Shortcut & Quick Revision")
         st.markdown("""
-        **Q: Define Previous Year and Assessment Year under the Income Tax Act, 1961. State exceptions.**
+        #### 1. Key Definitions to Memorize
+        - **Previous Year (Sec 3):** Financial year of earning.
+        - **Assessment Year [Sec 2(9)]:** Financial year of tax assessment.
         
-        1. **Introduction:** Under the Income Tax Act, 1961, income earned in a financial year is assessed in the subsequent financial year.
-        2. **Assessment Year [Section 2(9)]:** 
-           - Means a period of 12 months commencing on 1st April every year and ending on 31st March of the next year.
-           - It is the year in which income earned in the previous year is evaluated and tax is computed.
-        3. **Previous Year [Section 3]:**
-           - Means the financial year immediately preceding the assessment year. It is the year in which income is earned.
-           - Example: For Assessment Year 2026–27, the Previous Year is 2025–26.
-        4. **Exceptions to General Rule:**
-           - Income of non-residents leaving India (Section 174).
-           - Discontinued business (Section 176).
-           - Persons transferring assets to avoid tax (Section 175).
+        #### 2. University Examination Answers by Marks
+        * **2-Mark Short Question:**
+          * *Q:* Define Previous Year.
+          * *Answer:* Under Section 3, the Previous Year is the financial year (1st April to 31st March) immediately preceding the Assessment Year in which income is earned.
+        * **5-Mark Short Answer:**
+          * *Q:* Distinguish between Previous Year and Assessment Year.
+          * *Answer:* Previous Year is the year of earning income, whereas Assessment Year is the year of assessing and taxing it. Both span 12 months consecutively.
+        * **10-Mark Detailed Essay Question:**
+          * *Q:* Explain Previous Year and Assessment Year along with exceptions.
+          * *Answer Structure:* (1) Introduction, (2) Definitions (Sec 3 & 2(9)), (3) General Rule, (4) Statutory Exceptions (Sec 174, 174A, 175, 176), (5) Conclusion.
         """)
         
     with tab3:
         st.markdown("### Numerical Example & Python Implementation")
-        st.write("**Scenario:** Mr. Rajesh earns ₹6,00,000 between 1st April 2025 and 31st March 2026.")
+        st.write("**Scenario:** Mr. Amit earns ₹12,00,000 in PY 2025–26.")
         
         col1, col2 = st.columns(2)
         with col1:
-            st.info("**Calculation Steps:**\n1. Earning Period: 2025-26 $\rightarrow$ Previous Year\n2. Tax Assessment: 2026-27 $\rightarrow$ Assessment Year")
+            st.info("**Calculation Logic:**\n- Earning Period: 2025-26 (Previous Year)\n- Assessment Period: 2026-27 (Assessment Year)")
         with col2:
             py_start = st.number_input("Enter Previous Year Start Year:", value=2025, step=1)
             py_end = py_start + 1
@@ -60,7 +78,7 @@ def render():
             st.success(f"**Previous Year:** {py_start}-{str(py_end)[-2:]}\n\n**Assessment Year:** {ay_start}-{str(ay_end)[-2:]}")
             
         st.markdown("---")
-        st.markdown("### Python Code Implementation")
+        st.markdown("### Python Code Implementation & Explanation")
         st.code("""
 # Program to determine Assessment Year from a given Previous Year
 def get_assessment_year(previous_year_start):
@@ -77,13 +95,12 @@ print(f"Previous Year: {py}")
 print(f"Assessment Year: {ay}")
         """, language="python")
         st.markdown("""
-        **Line-by-Line Code Explanation:**
-        1. `def get_assessment_year(previous_year_start):` — Defines a function taking the starting year of the Previous Year.
-        2. `py_end = previous_year_start + 1` — Calculates the ending year of the financial period (e.g., 2025 + 1 = 2026).
-        3. `ay_start = py_end` — Assessment Year starts when the Previous Year ends (2026).
-        4. `ay_end = ay_start + 1` — Assessment Year ends in the following calendar year (2027).
-        5. `py_str` & `ay_str` — Formats strings into financial year formats (`"2025-26"` and `"2026-27"`).
-        6. `return` — Outputs the computed strings.
+        **Line-by-Line Explanation:**
+        1. `def get_assessment_year(...)`: Defines a reusable function taking the starting year of the Previous Year.
+        2. `py_end = previous_year_start + 1`: Computes the financial year end (2025 + 1 = 2026).
+        3. `ay_start = py_end`: Assessment Year starts in the calendar year the Previous Year ends (2026).
+        4. `ay_end = ay_start + 1`: Assessment Year ends in 2027.
+        5. `py_str` & `ay_str`: Formats into standard Indian financial year strings (`"2025-26"` and `"2026-27"`).
         """)
         
     with tab4:
@@ -91,9 +108,9 @@ print(f"Assessment Year: {ay}")
         user_q = st.text_input("Ask a question about Previous Year or Assessment Year:")
         if user_q:
             if "exception" in user_q.lower():
-                st.write("**Teacher's Answer:** Yes! Normally income is taxed in the next year (Assessment Year), but in special cases like a person leaving India permanently during the financial year, tax can be collected in the same year to prevent tax evasion.")
+                st.write("**Teacher's Answer:** The main exceptions occur when individuals leave India permanently (Sec 174) or close down a business (Sec 176) to prevent tax evasion.")
             else:
-                st.write(f"**Teacher's Answer:** That is a great question regarding '{user_q}'. Remember: **Previous Year** is when you earn money, and **Assessment Year** is when the government taxes it!")
+                st.write(f"**Teacher's Answer:** Excellent question regarding '{user_q}'. Remember that the Previous Year is when you earn money, and the Assessment Year is when the tax authorities compute and levy tax on it!")
                 
     with tab5:
         st.markdown("### Practice Exercise")
@@ -107,13 +124,13 @@ print(f"Assessment Year: {ay}")
             if "1st November 2025" in ans:
                 st.success("🎉 Correct! For a newly set-up business, the first previous year begins from the date of setting up the business and ends on 31st March.")
             else:
-                st.error("❌ Incorrect. Remember that for a new business, the previous year starts on the date business commences.")
+                st.error("❌ Incorrect. For a new business, the previous year starts on the date business commences.")
                 
     with tab6:
-        st.markdown("### Revision Notes & Key Formulas")
+        st.markdown("### Revision Checklist & Quick Formulas")
         st.markdown("""
-        - **Previous Year [Section 3]:** Financial year of income earning.
+        - **Previous Year (Section 3):** Financial year of income earning.
         - **Assessment Year [Section 2(9)]:** Financial year of tax assessment.
         - **General Rule:** PY $\rightarrow$ AY (e.g., PY 2025-26 $\rightarrow$ AY 2026-27).
-        - **First PY of New Business:** Starts from date of setting up business and ends on 31st March.
+        - **Exceptions:** Sections 174, 174A, 175, 176.
         """)
