@@ -1,0 +1,10 @@
+__pycache__/
+.streamlit/
+.env
+venv/
+.venv/
+dist/
+build/
+*.pyc
+*.pyo
+.DS_Store
