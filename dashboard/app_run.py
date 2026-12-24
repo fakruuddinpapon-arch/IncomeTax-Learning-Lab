@@ -1,7 +1,7 @@
 import streamlit as st
 from views import unit1_topic1, unit1_topic2, unit1_topic3, unit1_topics4_5, unit1_topics6_7, unit1_topics8_9_10
 from views import unit2_topic1, unit2_topic2, unit2_topic3, unit2_topic4, unit2_topic5
-from views import unit3_topic1, unit3_topic2, unit3_topic3
+from views import unit3_topic1, unit3_topic2, unit3_topic3, unit3_topics4_5_6
 
 st.set_page_config(
     page_title="IncomeTax-Learning-Lab",
@@ -73,7 +73,8 @@ elif "Unit III" in unit:
     topic = st.sidebar.selectbox("Select Topic", [
         "1. Capital Gains – Basic Concepts & Computation",
         "2. Capital Gains Exemptions [Sec 54, 54EC, 54F]",
-        "3. Income from Other Sources [Sec 56-59]"
+        "3. Income from Other Sources [Sec 56-59]",
+        "4, 5 & 6. Clubbing of Income & Deductions"
     ])
     
     if "Capital Gains – Basic Concepts" in topic:
@@ -82,6 +83,8 @@ elif "Unit III" in unit:
         unit3_topic2.render()
     elif "Income from Other Sources" in topic:
         unit3_topic3.render()
+    elif "Clubbing of Income & Deductions" in topic:
+        unit3_topics4_5_6.render()
     else:
         st.title(topic)
         st.info("🚧 This lesson is next on our roadmap!")
