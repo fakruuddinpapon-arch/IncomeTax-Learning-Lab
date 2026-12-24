@@ -2,7 +2,7 @@ import streamlit as st
 from views import unit1_topic1, unit1_topic2, unit1_topic3, unit1_topics4_5, unit1_topics6_7, unit1_topics8_9_10
 from views import unit2_topic1, unit2_topic2, unit2_topic3, unit2_topic4, unit2_topic5
 from views import unit3_topic1, unit3_topic2, unit3_topic3, unit3_topics4_5_6, unit3_topics7_8_9
-from views import unit4_topic1
+from views import unit4_topic1, unit4_topic2
 
 st.set_page_config(
     page_title="IncomeTax-Learning-Lab",
@@ -95,11 +95,14 @@ elif "Unit III" in unit:
 
 elif "Unit IV" in unit:
     topic = st.sidebar.selectbox("Select Topic", [
-        "1. Assessment of Hindu Undivided Families (HUF)"
+        "1. Assessment of Hindu Undivided Families (HUF)",
+        "2. Advance Tax & Assessment Procedures"
     ])
     
     if "Assessment of Hindu Undivided Families" in topic:
         unit4_topic1.render()
+    elif "Advance Tax & Assessment" in topic:
+        unit4_topic2.render()
     else:
         st.title(topic)
         st.info("🚧 This lesson is next on our roadmap!")
