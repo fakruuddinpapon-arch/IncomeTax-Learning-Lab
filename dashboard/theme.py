@@ -80,4 +80,4 @@ def inject_enterprise_theme():
             box-shadow: 0 1px 2px rgba(0,0,0,0.05);
         }
     </style>
-    """, unsafe_call_html=True if hasattr(st, "unsafe_call_html") else False) # fallback for safety
+    """, unsafe_allow_html=True) # fallback for safety
